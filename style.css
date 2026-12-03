@@ -1,0 +1,55 @@
+.clr{
+    color: #ec407a !important;
+}
+.bg{
+    background-color: #ef9a9a !important;
+}
+.hover{
+    border: 1px solid #ec407a !important;
+}
+.hover:hover{
+    background-color: #f0b2b2 !important;
+}
+.container {
+    max-width: 100%;
+    padding: 20px;
+}
+
+#productsContainer {
+    width: 100%;
+    margin: 0;
+    row-gap: 25px;
+}
+
+#productsContainer .card {
+    width: 100%;
+    height: 100%;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#productsContainer .card-img-top {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+#productsContainer .card-body {
+    padding: 15px;
+}
+
+#productsContainer .card-title {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#productsContainer .card-text {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+#productsContainer .card-footer {
+    background: white;
+    border-top: 1px solid #ddd;
+}
