@@ -1,15 +1,19 @@
-.clr{
+.clr {
     color: #ec407a !important;
 }
-.bg{
-    background-color: #ef9a9a !important;
+
+.bg {
+    background-color: #ffd69a !important;
 }
-.hover{
+
+.hover {
     border: 1px solid #ec407a !important;
 }
-.hover:hover{
-    background-color: #f0b2b2 !important;
+
+.hover:hover {
+    background-color: #ffd0d0 !important;
 }
+
 .container {
     max-width: 100%;
     padding: 20px;
